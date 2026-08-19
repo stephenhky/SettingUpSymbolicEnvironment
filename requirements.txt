@@ -3,5 +3,6 @@ scipy
 matplotlib
 sympy
 graphviz
-symbolic-plot-backends[all]
+sympy-plot-backends[all]
 ipywidgets
+jupyterlab
