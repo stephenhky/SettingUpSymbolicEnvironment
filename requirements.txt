@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+sympy
+graphviz
+symbolic-plot-backends[all]
+ipywidgets
